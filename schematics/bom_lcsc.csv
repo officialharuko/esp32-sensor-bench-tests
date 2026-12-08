@@ -1,0 +1,11 @@
+Designator,Component,Package,LCSC Part,Quantity,Notes
+U1,ESP32-WROOM-32 DevKit,30-Pin Module,C2837372,1,Main 3.3V microcontroller
+SEN1,A3144 Hall-Effect Sensor Module,3-Pin SIP,C2909804,1,Open-collector magnetic switch (GPIO 4)
+SEN2,HC-SR04 Ultrasonic Module,4-Pin Header,C40798,1,5V distance sensor (TRIG=GPIO5 ECHO=GPIO17)
+SEN3,ACS712ELCTR-30A-T Current Sensor,SOIC-8 / Module,C16938,1,66 mV/A current transducer (GPIO 34)
+R1,40 kOhm 1% 1/4W Resistor,Axial / 0805,C31828,1,Upper leg of 5:1 voltage divider
+R2,10 kOhm 1% 1/4W Resistor,Axial / 0805,C17414,1,Lower leg of 5:1 voltage divider (GPIO 35)
+R3,1 kOhm 1% 1/4W Resistor,Axial / 0805,C21190,1,Upper leg of 5V->3.3V Echo level shifter
+R4,2 kOhm 1% 1/4W Resistor,Axial / 0805,C21193,1,Lower leg of 5V->3.3V Echo level shifter
+R5,220 Ohm 1/4W Resistor,Axial / 0805,C17557,1,Current-limiting resistor for PWM test LED
+D1,5mm Green Indicator LED,T-1 3/4,C2286,1,GPIO 2 PWM duty verification LED
