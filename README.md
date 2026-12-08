@@ -2,6 +2,14 @@
 
 A collection of standalone **ESP32 / Arduino bench-test sketches**, **EasyEDA Standard Edition schematics**, SVG circuit diagrams, and an LCSC Bill of Materials for validating fundamental electronic components before integrating them into larger robotics or IoT builds.
 
+## Schematic Preview & Explanation
+
+![ESP32 Basic Sensor Bench Schematic](./schematics/sensor_test_bench.svg)
+
+- **Block 1 (Digital & Ultrasonic)**: Connects `A3144` Hall sensor to `GPIO 4` (`INPUT_PULLUP`) and protects `GPIO 17` from the 5V `HC-SR04` Echo pulse using a `1kΩ / 2kΩ` voltage divider (`3.33V` max).
+- **Block 2 (Analog ADC1)**: Scales `0–16.5V` DC down `5:1` (`40kΩ / 10kΩ`) into `GPIO 35` and routes `ACS712-30A` current output into `GPIO 34` (Wi-Fi-safe ADC1).
+- **Block 3 (PWM LED)**: Verifies 5 kHz LEDC PWM duty output on `GPIO 2` through a `220Ω` limiting resistor.
+
 ## Included Component Tests
 
 | # | Sketch | Component / Circuit | ESP32 Pins |
